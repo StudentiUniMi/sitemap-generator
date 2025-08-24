@@ -1,7 +1,4 @@
 https://studentiunimi.it/
-https://studentiunimi.it/courses/
-https://studentiunimi.it/groups/
 https://studentiunimi.it/services/
 https://studentiunimi.it/rules/
-https://studentiunimi.it/university
-https://studentiunimi.it/organization/
+https://studentiunimi.it/about/
