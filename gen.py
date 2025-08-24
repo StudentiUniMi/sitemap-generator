@@ -28,7 +28,7 @@ def generate_groups():
             )
         ).json()
         for degree in degrees:
-            ris.append("https://studentiunimi.it/courses/" + degree["slug"])
+            ris.append("https://studentiunimi.it/degrees/" + degree["slug"])
     return ris
 
 
